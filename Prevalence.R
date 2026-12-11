@@ -40,7 +40,7 @@ hist(b.data$MH,
      main = "b data mental health frequencies", 
      xlab = "no mental health issues vs mental health issues")
 
-##b data
+##p data
 #converting mental health data to dummy binomial variables
 b.data$MH <- ifelse(b.data$MH=="Y",1, 0) #1 if yes to mental health, 0 otherwise
 #converint to numeric to make histogram
