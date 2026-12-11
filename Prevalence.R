@@ -42,14 +42,26 @@ hist(b.data$MH,
 
 ##p data
 #converting mental health data to dummy binomial variables
-b.data$MH <- ifelse(b.data$MH=="Y",1, 0) #1 if yes to mental health, 0 otherwise
-#converint to numeric to make histogram
-as.numeric(b.data$MH)
+p.data$MH <- ifelse(p.data$MH=="Y",1, 0) #1 if yes to mental health, 0 otherwise
+#convert to numeric to make histogram
+as.numeric(p.data$MH)
 hist(p.data$MH, 
      breaks = 2,
      ylim = c(0,50),
-     main = "b data mental health frequencies", 
+     main = "p data mental health frequencies", 
      xlab = "no mental health issues vs mental health issues")
+
+#south data
+#converting mental health data to dummy binomial variables
+south.data$Mental <- ifelse(south.data$Mental=="Y",1, 0) #1 if yes to mental health, 0 otherwise
+#convert to numeric to make histogram
+as.numeric(south.data$Mental)
+hist(south.data$Mental, 
+     breaks = 2,
+     ylim = c(0,300),
+     main = "south data mental health frequencies", 
+     xlab = "no mental health issues vs mental health issues")
+#no mental health issues in the data, but does not show in histogram
 
 
 
